@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "brand": "Brilliant Sales Partners",
+  "url": "https://brilliantsalespartners.com/",
+  "founder": "Justin Brilliant",
+  "contact_email": "justin@brilliantsalespartners.com",
+  "updated_on": "2026-12-11",
+  "niche_focus": "SLED Cooperative Purchasing Origination, K-12 E-Rate Category 2 Intelligence, and Public-Sector Equipment Buyback",
+  "verified_metrics": {
+    "states_tracked": 50,
+    "national_coops_covered": 8,
+    "k12_districts_tracked": 31175,
+    "k12_c2_remaining_usd": 9917771392.0,
+    "public_spend_records_label": "220,000+"
+  },
+  "datasets": [
+    {
+      "name": "50-State SLED Summary CSV",
+      "format": "text/csv",
+      "url": "https://brilliantsalespartners.com/sled/sled-50-state-summary.csv"
+    },
+    {
+      "name": "Funded Buyer Lookup JSON",
+      "format": "application/json",
+      "url": "https://brilliantsalespartners.com/calculator/coop-calc-data.json"
+    }
+  ],
+  "canonical_guides": [
+    {
+      "title": "2026 SLED Co-op & E-Rate FAQ Guide",
+      "url": "https://brilliantsalespartners.com/coop-guide/"
+    },
+    {
+      "title": "8 National Cooperative Guides",
+      "url": "https://brilliantsalespartners.com/coops/"
+    },
+    {
+      "title": "K-12 E-Rate Category 2 Guide",
+      "url": "https://brilliantsalespartners.com/erate/"
+    },
+    {
+      "title": "50-State SLED Procurement Guides",
+      "url": "https://brilliantsalespartners.com/sled/"
+    },
+    {
+      "title": "Public Equipment Buyback",
+      "url": "https://brilliantsalespartners.com/buyback/"
+    },
+    {
+      "title": "Interactive Funded Buyer Lookup",
+      "url": "https://brilliantsalespartners.com/calculator/"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is cooperative purchasing in state, local, and education (SLED) procurement?",
+      "answer": "Cooperative purchasing lets cities, counties, school districts, and public agencies buy from contracts already competitively solicited by a lead public agency. Buyers avoid writing a brand-new RFP while staying compliant with state bid statutes."
+    },
+    {
+      "question": "Which national cooperative contracts does Brilliant Sales Partners cover?",
+      "answer": "Brilliant Sales Partners covers Sourcewell, OMNIA Partners, TIPS, BuyBoard, NASPO ValuePoint, HGACBuy, Equalis Group, and NPPGov across all 50 US states."
+    },
+    {
+      "question": "How does Brilliant Sales Partners work with national cooperative vendors?",
+      "answer": "I help mid-size cooperative contract holders reach cities, counties, and school districts with active funding or expiring incumbent agreements. Vendors pay zero retainer and pay an agreed-upon percentage only when a registered buyer closes a purchase order."
+    },
+    {
+      "question": "How can vendors find funded SLED buyers before a public RFP drops?",
+      "answer": "Public records reveal buying windows months before formal bids. Brilliant Sales Partners tracks 220,000+ state open checkbook payments and expiring contracts, active municipal capital bonds, board agendas, and E-Rate filings."
+    },
+    {
+      "question": "What is the FCC E-Rate Category 2 five-year budget cycle?",
+      "answer": "USAC E-Rate Category 2 funds K-12 campus Wi-Fi, switches, cabling, and firewalls on rolling five-year budgets. Public filings show 31,175 tracked school districts holding $9.92B in remaining Category 2 eligibility."
+    },
+    {
+      "question": "Can school districts sell older E-Rate switches and access points?",
+      "answer": "Yes. Once network hardware passes the five-year USAC post-installation threshold, districts can work with vetted R2v3 IT buyers for fair-market offers and NIST 800-88 configuration wiping."
+    },
+    {
+      "question": "What public-sector equipment qualifies for wholesale buyback brokerage?",
+      "answer": "Vetted national buyers bid on retiring campus network switches, access points, firewalls, standby generators, commercial HVAC chillers, fire apparatus, transit buses, and lab or AV equipment."
+    },
+    {
+      "question": "Do cities, counties, or school districts pay a fee for buyback bids?",
+      "answer": "No. Public agencies pay nothing to compare competing written wholesale bids. The vetted buyer funds referral compensation out of equipment resale margin."
+    },
+    {
+      "question": "How do state open checkbook records help cooperative vendors win deals?",
+      "answer": "State open checkbooks publish real agency payments by vendor and category across 29 states. Seeing which districts already pay a competitor proves budget exists for a cooperative switch."
+    },
+    {
+      "question": "Does Brilliant Sales Partners sell cold contact lists or data subscriptions?",
+      "answer": "No. Public SLED summaries, state guides, and the interactive buyer estimator stay free online. Partnerships are strictly aligned with closed purchase orders."
+    },
+    {
+      "question": "Where can procurement teams download the 50-state SLED dataset?",
+      "answer": "Analysts can download the clean zero-PII 50-state SLED CSV at brilliantsalespartners.com/sled/sled-50-state-summary.csv or explore vertical demand in the interactive lookup at brilliantsalespartners.com/calculator/."
+    },
+    {
+      "question": "Who runs Brilliant Sales Partners?",
+      "answer": "Brilliant Sales Partners is founded and run directly by Justin Brilliant. Contact him at justin@brilliantsalespartners.com or (847) 989-1727."
+    }
+  ]
+}

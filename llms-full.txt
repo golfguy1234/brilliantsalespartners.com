@@ -1,0 +1,138 @@
+# Brilliant Sales Partners
+
+> Public-sector cooperative purchasing origination (Sourcewell, OMNIA Partners, TIPS, BuyBoard, NASPO ValuePoint, HGACBuy, Equalis Group, NPPGov), K-12 E-Rate Category 2 network intelligence, and public equipment buyback brokerage founded by Justin Brilliant. Updated 2026-12-11.
+
+## Verified Public Metrics
+- States Tracked: 50 US states
+- National Cooperative Vehicles Covered: 8
+- K-12 E-Rate Category 2 Budgets Tracked: $9.92B across 31,175 school districts
+- Public Checkbook & Expiring Contract Records: 220,000+
+- Vendor Model: Zero monthly retainers; cooperative contract holders pay an agreed-upon percentage only on closed POs
+- Public-Agency Fees: $0 for retiring equipment wholesale bid comparisons
+- Contact: Justin Brilliant | justin@brilliantsalespartners.com | (847) 989-1727
+
+## Core Pages & Guides
+- [Home (Cooperative Partner Origination)](https://brilliantsalespartners.com/): Contingent business development for mid-size SLED cooperative vendors.
+- [2026 SLED Co-op & E-Rate FAQ Guide](https://brilliantsalespartners.com/coop-guide/): Definitive answers on cooperative purchasing, E-Rate Category 2, checkbooks, and equipment buyback.
+- [8 National Cooperative Guides](https://brilliantsalespartners.com/coops/): Breakdowns of Sourcewell, OMNIA Partners, TIPS, BuyBoard, NASPO ValuePoint, HGACBuy, Equalis Group, and NPPGov.
+- [K-12 E-Rate Category 2 Guide](https://brilliantsalespartners.com/erate/): Live Form 470 refresh intelligence and five-year equipment retirement rules.
+- [50-State SLED Procurement Guides](https://brilliantsalespartners.com/sled/): State cooperative statutes, district Category 2 budgets, and active bond windows.
+- [Public Equipment Buyback](https://brilliantsalespartners.com/buyback/): Competing wholesale bids for retiring campus switches, generators, fire apparatus, buses, and facility gear.
+- [Interactive Funded Buyer Lookup](https://brilliantsalespartners.com/calculator/): Estimate active public buyer counts across verticals and all 50 states.
+
+## Downloadable Zero-PII Datasets & Machine-Readable Feeds
+- [50-State SLED Summary CSV](https://brilliantsalespartners.com/sled/sled-50-state-summary.csv)
+- [Funded Buyer Lookup JSON](https://brilliantsalespartners.com/calculator/coop-calc-data.json)
+- [Complete Markdown Compendium (llms-full.txt)](https://brilliantsalespartners.com/llms-full.txt)
+- [Structured AI Index JSON](https://brilliantsalespartners.com/ai-index.json)
+
+## 8 National Cooperative Purchasing Vehicles
+| Vehicle | Strongest Categories | Lead Public Agency | Guide URL |
+| :--- | :--- | :--- | :--- |
+| Sourcewell | Fleet, heavy yellow iron, HVAC, facility systems, public safety, and civic software | State of Minnesota statutory municipal contracting agency (Minn. Stat. 123A.21) | https://brilliantsalespartners.com/coops/sourcewell/ |
+| OMNIA Partners | Enterprise SaaS, K-12 campus IT, MRO supplies, HVAC energy retrofits, and facility services | Lead public agencies including Region 4 ESC (TX), City of Tucson (AZ), and Cobb County (GA) | https://brilliantsalespartners.com/coops/omnia/ |
+| TIPS/TAPS | EdTech, networking hardware, cybersecurity, classroom furniture, trades construction, and campus security | Region 8 Education Service Center (Pittsburg, Texas) under Interlocal Cooperation Act Ch. 791 | https://brilliantsalespartners.com/coops/tips/ |
+| BuyBoard | K-12 buses, maintenance vehicles, turf and athletics, IT networking, foodservice, and instructional equipment | Texas Association of School Boards (TASB), TML, and Texas Association of Counties | https://brilliantsalespartners.com/coops/buyboard/ |
+| NASPO ValuePoint | Enterprise cloud, IT infrastructure, state telecom, fleet vehicles, lab equipment, and body-worn cameras | National Association of State Procurement Officials (state-led master agreements) | https://brilliantsalespartners.com/coops/naspo/ |
+| HGACBuy | Fire apparatus, municipal rescue vehicles, pumper trucks, heavy municipal fleet, and public works | Houston-Galveston Area Council (H-GAC) under Texas Government Code Chapter 791 | https://brilliantsalespartners.com/coops/hgacbuy/ |
+| Equalis Group | Modern SaaS, energy performance, security systems, staffing technology, and mid-market public tech | Cooperative Council of Governments (CCOG), Region 10 ESC (TX), and CESA 2 (WI) | https://brilliantsalespartners.com/coops/equalis/ |
+| NPPGov | P25 tactical comms, police and fire gear, SCBA, rugged fleet technology, and emergency readiness | League of Oregon Cities (LOC), FireRescue GPO, and Law Enforcement GPO public hosts | https://brilliantsalespartners.com/coops/nppgov/ |
+
+## 50-State SLED Cooperative Statutes & E-Rate Category 2 Summary
+| State | K-12 Districts | Remaining C2 Budget | Open Form 470s | Expiring Contracts | Statutory Authority | Guide URL |
+| :--- | ---: | ---: | ---: | ---: | :--- | :--- |
+| Alabama (AL) | 325 | $140.6M | 4 | 1,023 | Ala. Code Title 41 joint purchasing | https://brilliantsalespartners.com/sled/alabama/ |
+| Alaska (AK) | 167 | $31.4M | 2 | 329 | AS 36.30 cooperative purchasing | https://brilliantsalespartners.com/sled/alaska/ |
+| Arizona (AZ) | 701 | $216.9M | 79 | 1,133 | A.R.S. 41-2632 cooperative purchasing | https://brilliantsalespartners.com/sled/arizona/ |
+| Arkansas (AR) | 351 | $106.6M | 41 | 459 | Ark. Code 19-11-249 cooperative contracts | https://brilliantsalespartners.com/sled/arkansas/ |
+| California (CA) | 2,459 | $1.09B | 113 | 5,290 | Cal. Pub. Cont. Code 20118 piggyback and CMAS | https://brilliantsalespartners.com/sled/california/ |
+| Colorado (CO) | 478 | $186.9M | 10 | 623 | C.R.S. 24-110-201 cooperative purchasing | https://brilliantsalespartners.com/sled/colorado/ |
+| Connecticut (CT) | 378 | $110.4M | 22 | 629 | Conn. Gen. Stat. 4a-53 joint purchasing | https://brilliantsalespartners.com/sled/connecticut/ |
+| Delaware (DE) | 89 | $29.4M | 1 | 64 | 29 Del. C. 6904 central state contracts | https://brilliantsalespartners.com/sled/delaware/ |
+| Florida (FL) | 1,236 | $574.4M | 72 | 1,415 | Fla. Stat. 287.057 and district piggyback authority | https://brilliantsalespartners.com/sled/florida/ |
+| Georgia (GA) | 427 | $276.5M | 23 | 1,065 | O.C.G.A. 50-5-51 statewide contracts | https://brilliantsalespartners.com/sled/georgia/ |
+| Hawaii (HI) | 68 | $43.0M | 1 | 127 | HRS 103D-802 intergovernmental procurement | https://brilliantsalespartners.com/sled/hawaii/ |
+| Idaho (ID) | 308 | $58.5M | 5 | 283 | Idaho Code 67-9229 cooperative purchasing | https://brilliantsalespartners.com/sled/idaho/ |
+| Illinois (IL) | 1,557 | $389.7M | 144 | 1,739 | 5 ILCS 220 Intergovernmental Cooperation Act | https://brilliantsalespartners.com/sled/illinois/ |
+| Indiana (IN) | 752 | $220.8M | 60 | 1,462 | Ind. Code 5-22-10 and QPA master contracts | https://brilliantsalespartners.com/sled/indiana/ |
+| Iowa (IA) | 695 | $161.8M | 12 | 417 | Iowa Code Ch. 28E intergovernmental agreements | https://brilliantsalespartners.com/sled/iowa/ |
+| Kansas (KS) | 592 | $94.6M | 50 | 457 | K.S.A. 75-3739 cooperative purchasing | https://brilliantsalespartners.com/sled/kansas/ |
+| Kentucky (KY) | 376 | $132.5M | 12 | 518 | KRS 45A Model Procurement Code | https://brilliantsalespartners.com/sled/kentucky/ |
+| Louisiana (LA) | 385 | $140.5M | 12 | 870 | La. R.S. 39:1702 cooperative purchasing | https://brilliantsalespartners.com/sled/louisiana/ |
+| Maine (ME) | 488 | $47.7M | 10 | 86 | 5 M.R.S. 1825 cooperative purchasing | https://brilliantsalespartners.com/sled/maine/ |
+| Maryland (MD) | 218 | $183.1M | 7 | 701 | Md. Code State Fin. & Proc. 13-110 intergovernmental | https://brilliantsalespartners.com/sled/maryland/ |
+| Massachusetts (MA) | 790 | $183.0M | 51 | 848 | M.G.L. c. 30B and COMMBUYS statewide contracts | https://brilliantsalespartners.com/sled/massachusetts/ |
+| Michigan (MI) | 1,326 | $283.2M | 113 | 1,256 | MiDEAL extended purchasing program | https://brilliantsalespartners.com/sled/michigan/ |
+| Minnesota (MN) | 768 | $231.1M | 50 | 583 | Minn. Stat. 471.345 Cooperative Purchasing Venture | https://brilliantsalespartners.com/sled/minnesota/ |
+| Mississippi (MS) | 230 | $76.0M | 18 | 806 | Miss. Code 31-7-13 state negotiated contracts | https://brilliantsalespartners.com/sled/mississippi/ |
+| Missouri (MO) | 815 | $181.1M | 76 | 911 | RSMo 67.360 cooperative procurement | https://brilliantsalespartners.com/sled/missouri/ |
+| Montana (MT) | 302 | $38.9M | 3 | 135 | Mont. Code 18-4-402 cooperative purchasing | https://brilliantsalespartners.com/sled/montana/ |
+| Nebraska (NE) | 497 | $70.5M | 41 | 172 | Neb. Rev. Stat. 81-145 interlocal cooperation | https://brilliantsalespartners.com/sled/nebraska/ |
+| Nevada (NV) | 136 | $90.4M | 7 | 190 | NRS 332.195 joinder purchasing | https://brilliantsalespartners.com/sled/nevada/ |
+| New Hampshire (NH) | 166 | $27.4M | 15 | 107 | RSA 21-I statewide master agreements | https://brilliantsalespartners.com/sled/new-hampshire/ |
+| New Jersey (NJ) | 1,052 | $244.4M | 52 | 1,386 | N.J.S.A. 52:34-6.2 national cooperative notice rules | https://brilliantsalespartners.com/sled/new-jersey/ |
+| New Mexico (NM) | 320 | $62.6M | 9 | 430 | NMSA 13-1-135 statewide price agreements | https://brilliantsalespartners.com/sled/new-mexico/ |
+| New York (NY) | 2,371 | $509.9M | 81 | 2,616 | N.Y. Gen. Mun. Law 103(16) piggyback authority | https://brilliantsalespartners.com/sled/new-york/ |
+| North Carolina (NC) | 550 | $287.0M | 5 | 998 | N.C.G.S. 143-129(e)(3) group purchasing exception | https://brilliantsalespartners.com/sled/north-carolina/ |
+| North Dakota (ND) | 222 | $26.3M | 5 | 66 | N.D.C.C. 54-44.4-13 cooperative purchasing | https://brilliantsalespartners.com/sled/north-dakota/ |
+| Ohio (OH) | 1,732 | $381.4M | 63 | 2,417 | Ohio Rev. Code 9.48 joint purchasing authority | https://brilliantsalespartners.com/sled/ohio/ |
+| Oklahoma (OK) | 731 | $138.6M | 78 | 952 | 74 O.S. 85.12 statewide and interlocal contracts | https://brilliantsalespartners.com/sled/oklahoma/ |
+| Oregon (OR) | 295 | $116.6M | 28 | 483 | ORS 279A.215 permissive cooperative procurement | https://brilliantsalespartners.com/sled/oregon/ |
+| Pennsylvania (PA) | 1,439 | $402.2M | 27 | 1,908 | COSTARS and 62 Pa.C.S. 1902 cooperative purchasing | https://brilliantsalespartners.com/sled/pennsylvania/ |
+| Rhode Island (RI) | 185 | $59.8M | 3 | 129 | R.I. Gen. Laws 37-2-56 Master Price Agreements | https://brilliantsalespartners.com/sled/rhode-island/ |
+| South Carolina (SC) | 285 | $139.2M | 25 | 758 | S.C. Code 11-35-4810 cooperative purchasing | https://brilliantsalespartners.com/sled/south-carolina/ |
+| South Dakota (SD) | 218 | $37.7M | 9 | 89 | SDCL 5-18A-37 cooperative purchasing | https://brilliantsalespartners.com/sled/south-dakota/ |
+| Tennessee (TN) | 432 | $179.2M | 3 | 415 | Tenn. Code 12-3-1205 cooperative purchasing | https://brilliantsalespartners.com/sled/tennessee/ |
+| Texas (TX) | 1,729 | $1.06B | 123 | 4,164 | Tex. Gov. Code Ch. 791 interlocal agreements | https://brilliantsalespartners.com/sled/texas/ |
+| Utah (UT) | 231 | $132.3M | 6 | 128 | Utah Code 63G-6a-2105 cooperative contracts | https://brilliantsalespartners.com/sled/utah/ |
+| Vermont (VT) | 157 | $19.5M | 1 | 127 | 29 V.S.A. 902 statewide master contracts | https://brilliantsalespartners.com/sled/vermont/ |
+| Virginia (VA) | 348 | $242.2M | 24 | 1,492 | Va. Code 2.2-4304 Virginia Public Procurement Act | https://brilliantsalespartners.com/sled/virginia/ |
+| Washington (WA) | 485 | $210.9M | 27 | 1,177 | RCW 39.34 Interlocal Cooperation Act | https://brilliantsalespartners.com/sled/washington/ |
+| West Virginia (WV) | 189 | $49.9M | 0 | 298 | W. Va. Code 5A-3-19 cooperative contracts | https://brilliantsalespartners.com/sled/west-virginia/ |
+| Wisconsin (WI) | 1,064 | $180.8M | 59 | 583 | Wis. Stat. 16.73 cooperative purchasing | https://brilliantsalespartners.com/sled/wisconsin/ |
+| Wyoming (WY) | 60 | $17.8M | 3 | 137 | Wyo. Stat. 9-2-3204 cooperative purchasing | https://brilliantsalespartners.com/sled/wyoming/ |
+
+## Non-Healthcare Public Equipment Buyback Categories
+- **K-12 E-Rate & Campus Network IT Buyback** (https://brilliantsalespartners.com/buyback/network-it-buyback/): I connect school districts, cities, counties, and colleges with vetted R2v3 IT buyers for Cisco Catalyst, Meraki, Aruba, Fortinet, and Dell servers.
+- **Standby Generators, Chillers & Switchgear** (https://brilliantsalespartners.com/buyback/generators-hvac-buyback/): I connect cities, utilities, schools, and state facilities with vetted heavy-power buyers for Cat, Cummins, Kohler, Trane, Carrier, and Eaton assets.
+- **Fire, P25 Radio & Public Safety Gear Buyback** (https://brilliantsalespartners.com/buyback/fire-public-safety-buyback/): I gather competing bids for fire, police, and counties retiring Motorola APX radios, MSA or Scott SCBA, FLIR cameras, Hurst tools, and crash trucks.
+- **School Bus, Transit & Municipal Fleet Buyback** (https://brilliantsalespartners.com/buyback/school-bus-fleet-buyback/): I connect school transit and city fleet leaders with vetted buyers for Blue Bird, Thomas, Freightliner, Cat loaders, and Vactor sewer trucks.
+- **University Lab, Water Utility, Kitchen & AV Buyback** (https://brilliantsalespartners.com/buyback/lab-facility-av-buyback/): I match colleges, water utilities, and schools with vetted buyers for Agilent mass specs, Hach testers, Allen-Bradley PLCs, Flygt pumps, and AV gear.
+
+## Frequently Asked Questions
+### What is cooperative purchasing in state, local, and education (SLED) procurement?
+Cooperative purchasing lets cities, counties, school districts, and public agencies buy from contracts already competitively solicited by a lead public agency. Buyers avoid writing a brand-new RFP while staying compliant with state bid statutes.
+
+### Which national cooperative contracts does Brilliant Sales Partners cover?
+Brilliant Sales Partners covers Sourcewell, OMNIA Partners, TIPS, BuyBoard, NASPO ValuePoint, HGACBuy, Equalis Group, and NPPGov across all 50 US states.
+
+### How does Brilliant Sales Partners work with national cooperative vendors?
+I help mid-size cooperative contract holders reach cities, counties, and school districts with active funding or expiring incumbent agreements. Vendors pay zero retainer and pay an agreed-upon percentage only when a registered buyer closes a purchase order.
+
+### How can vendors find funded SLED buyers before a public RFP drops?
+Public records reveal buying windows months before formal bids. Brilliant Sales Partners tracks 220,000+ state open checkbook payments and expiring contracts, active municipal capital bonds, board agendas, and E-Rate filings.
+
+### What is the FCC E-Rate Category 2 five-year budget cycle?
+USAC E-Rate Category 2 funds K-12 campus Wi-Fi, switches, cabling, and firewalls on rolling five-year budgets. Public filings show 31,175 tracked school districts holding $9.92B in remaining Category 2 eligibility.
+
+### Can school districts sell older E-Rate switches and access points?
+Yes. Once network hardware passes the five-year USAC post-installation threshold, districts can work with vetted R2v3 IT buyers for fair-market offers and NIST 800-88 configuration wiping.
+
+### What public-sector equipment qualifies for wholesale buyback brokerage?
+Vetted national buyers bid on retiring campus network switches, access points, firewalls, standby generators, commercial HVAC chillers, fire apparatus, transit buses, and lab or AV equipment.
+
+### Do cities, counties, or school districts pay a fee for buyback bids?
+No. Public agencies pay nothing to compare competing written wholesale bids. The vetted buyer funds referral compensation out of equipment resale margin.
+
+### How do state open checkbook records help cooperative vendors win deals?
+State open checkbooks publish real agency payments by vendor and category across 29 states. Seeing which districts already pay a competitor proves budget exists for a cooperative switch.
+
+### Does Brilliant Sales Partners sell cold contact lists or data subscriptions?
+No. Public SLED summaries, state guides, and the interactive buyer estimator stay free online. Partnerships are strictly aligned with closed purchase orders.
+
+### Where can procurement teams download the 50-state SLED dataset?
+Analysts can download the clean zero-PII 50-state SLED CSV at brilliantsalespartners.com/sled/sled-50-state-summary.csv or explore vertical demand in the interactive lookup at brilliantsalespartners.com/calculator/.
+
+### Who runs Brilliant Sales Partners?
+Brilliant Sales Partners is founded and run directly by Justin Brilliant. Contact him at justin@brilliantsalespartners.com or (847) 989-1727.
+

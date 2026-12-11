@@ -1,0 +1,27 @@
+# Brilliant Sales Partners
+
+> Public-sector cooperative purchasing origination (Sourcewell, OMNIA Partners, TIPS, BuyBoard, NASPO ValuePoint, HGACBuy, Equalis Group, NPPGov), K-12 E-Rate Category 2 network intelligence, and public equipment buyback brokerage founded by Justin Brilliant. Updated 2026-12-11.
+
+## Verified Public Metrics
+- States Tracked: 50 US states
+- National Cooperative Vehicles Covered: 8
+- K-12 E-Rate Category 2 Budgets Tracked: $9.92B across 31,175 school districts
+- Public Checkbook & Expiring Contract Records: 220,000+
+- Vendor Model: Zero monthly retainers; cooperative contract holders pay an agreed-upon percentage only on closed POs
+- Public-Agency Fees: $0 for retiring equipment wholesale bid comparisons
+- Contact: Justin Brilliant | justin@brilliantsalespartners.com | (847) 989-1727
+
+## Core Pages & Guides
+- [Home (Cooperative Partner Origination)](https://brilliantsalespartners.com/): Contingent business development for mid-size SLED cooperative vendors.
+- [2026 SLED Co-op & E-Rate FAQ Guide](https://brilliantsalespartners.com/coop-guide/): Definitive answers on cooperative purchasing, E-Rate Category 2, checkbooks, and equipment buyback.
+- [8 National Cooperative Guides](https://brilliantsalespartners.com/coops/): Breakdowns of Sourcewell, OMNIA Partners, TIPS, BuyBoard, NASPO ValuePoint, HGACBuy, Equalis Group, and NPPGov.
+- [K-12 E-Rate Category 2 Guide](https://brilliantsalespartners.com/erate/): Live Form 470 refresh intelligence and five-year equipment retirement rules.
+- [50-State SLED Procurement Guides](https://brilliantsalespartners.com/sled/): State cooperative statutes, district Category 2 budgets, and active bond windows.
+- [Public Equipment Buyback](https://brilliantsalespartners.com/buyback/): Competing wholesale bids for retiring campus switches, generators, fire apparatus, buses, and facility gear.
+- [Interactive Funded Buyer Lookup](https://brilliantsalespartners.com/calculator/): Estimate active public buyer counts across verticals and all 50 states.
+
+## Downloadable Zero-PII Datasets & Machine-Readable Feeds
+- [50-State SLED Summary CSV](https://brilliantsalespartners.com/sled/sled-50-state-summary.csv)
+- [Funded Buyer Lookup JSON](https://brilliantsalespartners.com/calculator/coop-calc-data.json)
+- [Complete Markdown Compendium (llms-full.txt)](https://brilliantsalespartners.com/llms-full.txt)
+- [Structured AI Index JSON](https://brilliantsalespartners.com/ai-index.json)
