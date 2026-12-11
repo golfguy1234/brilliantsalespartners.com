@@ -6,11 +6,11 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#0F2742">
 <title>Funded Public Buyer Lookup | Brilliant Sales Partners</title>
-<meta name="description" content="Inspect live non-healthcare federal and state grants, expiring contracts, active municipal bonds, unused K-12 E-Rate budgets, and 21-state open checkbooks by vertical and state.">
+<meta name="description" content="Filter live non-healthcare public grants, expiring contracts, municipal bonds, E-Rate budgets, and 21-state checkbooks by vertical and state.">
 <meta name="author" content="Justin Brilliant">
 <link rel="canonical" href="https://brilliantsalespartners.com/calculator/">
 <meta property="og:title" content="Funded Public Buyer Lookup | Brilliant Sales Partners">
-<meta property="og:description" content="Inspect live non-healthcare federal and state grants, expiring contracts, active municipal bonds, unused K-12 E-Rate budgets, and 21-state open checkbooks by vertical and state.">
+<meta property="og:description" content="Filter live non-healthcare public grants, expiring contracts, municipal bonds, E-Rate budgets, and 21-state checkbooks by vertical and state.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://brilliantsalespartners.com/calculator/">
 <meta property="og:image" content="https://brilliantsalespartners.com/assets/og-image.png">
@@ -22,6 +22,7 @@
 <meta name="google-site-verification" content="HuDNMVoWq_Hei80RcLVaYDYrZdTKT0D3wyA07uUhDjM">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XG6723BXT5"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XG6723BXT5');</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Brilliant Sales Partners Funded Public Buyer Lookup", "url": "https://brilliantsalespartners.com/calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "All", "description": "Filter live non-healthcare public grants, expiring contracts, municipal bonds, E-Rate budgets, and 21-state checkbooks by vertical and state."}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Brilliant Sales Partners", "item": "https://brilliantsalespartners.com/"}, {"@type": "ListItem", "position": 2, "name": "Funded Buyer Lookup", "item": "https://brilliantsalespartners.com/calculator/"}]}]</script>
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body id="top">
@@ -46,6 +47,7 @@
     <div class="controls">
       <div class="fg"><label for="vertSel">1. Buyer Vertical</label><select id="vertSel"></select></div>
       <div class="fg"><label for="stSel">2. Target State</label><select id="stSel"><option value="ALL">All 50 States (Nationwide)</option></select></div>
+      <div class="fg"><button id="copyFilterBtn" type="button" class="btn btn-line">Copy Filter Link</button></div>
     </div>
   </div>
 </section>
@@ -65,6 +67,7 @@
       </div>
     </div>
 
+    <div class="panel" id="topStatesPanel"></div>
     <div class="panel" id="checkbookPanel"><noscript><p class="meta">Enable JavaScript to inspect live state-by-state buyer counts, or browse the <a href="/sled/">50-State SLED Guides</a>.</p></noscript></div>
 
     <div class="cta-box">
@@ -79,10 +82,21 @@
 
 </main>
 <footer class="site-footer">
-  <div class="shell footer-inner">
-    <a class="footer-brand" href="/">Brilliant Sales Partners<span aria-hidden="true">.</span></a>
-    <div class="footer-links"><a href="/">Home</a><a href="/coops/">National Co-ops</a><a href="/erate/">E-Rate Guide</a><a href="/sled/">50-State SLED</a><a href="/buyback/">Equipment Buyback</a><a href="/calculator/">Buyer Lookup</a><a href="/privacy/">Privacy</a></div>
-    <p class="copyright">&copy; 2026 Brilliant Sales Partners. Public datasets only; zero public-agency fees.</p>
+  <div class="shell">
+    <div class="footer-top">
+      <a class="footer-brand" href="/">Brilliant Sales Partners<span aria-hidden="true">.</span></a>
+      <div class="footer-links"><a href="/">Home</a><a href="/coops/">National Co-ops</a><a href="/erate/">E-Rate Guide</a><a href="/sled/">50-State SLED</a><a href="/buyback/">Equipment Buyback</a><a href="/calculator/">Buyer Lookup</a><a href="/privacy/">Privacy</a></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Brilliant Sales Partners. Public datasets only; zero public-agency fees.</p>
+      <div class="footer-contact">
+        <a href="mailto:justin@brilliantsalespartners.com?subject=Brilliant%20Sales%20Partners%20Inquiry">justin@brilliantsalespartners.com</a>
+        <span aria-hidden="true">|</span>
+        <a href="tel:+18479891727">(847) 989-1727</a>
+        <span aria-hidden="true">|</span>
+        <span>Glenview, IL</span>
+      </div>
+    </div>
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
@@ -94,9 +108,13 @@
   var kpiGrid=document.getElementById('kpiGrid');
   var sampleBody=document.getElementById('sampleBody');
   var sampleTitle=document.getElementById('sampleTitle');
+  var topStatesPanel=document.getElementById('topStatesPanel');
   var cbPanel=document.getElementById('checkbookPanel');
+  var copyBtn=document.getElementById('copyFilterBtn');
   var ctaTitle=document.getElementById('ctaTitle');
   var ctaBtn=document.getElementById('ctaBtn');
+  var ST_NAMES={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
+  function stSlug(code){return String(ST_NAMES[code]||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
 
   function el(tag,cls,txt){
     var n=document.createElement(tag);
@@ -127,10 +145,10 @@
         ?['Pre-RFP Board Signals',(data.board_signals||0).toLocaleString(),'Council and board capital approvals',false]
         :['Indexed Co-op Holders',(vObj.tracked_coop_holders||0).toLocaleString(),'Active contract holders tracked in this vertical',false]);
     var card1Sub=(data.muni_bonds||0)>0
-      ?(fmtMoney(data.fresh_usd)+' verified awards + '+(data.open_rfps||0).toLocaleString()+' live open RFPs')
-      :(fmtMoney(data.fresh_usd)+' in verified recent public awards');
+      ?(fmtMoney(data.fresh_usd)+' since Aug 2026 + '+(data.open_rfps||0).toLocaleString()+' open RFPs')
+      :(fmtMoney(data.fresh_usd)+' in verified awards since Aug 2026');
     var cards=[
-      ['Fresh Funded Buyers (>= Aug 2026)',(data.fresh_buyers||0).toLocaleString(),card1Sub,true],
+      ['Fresh Funded Buyers',(data.fresh_buyers||0).toLocaleString(),card1Sub,true],
       ['Expiring Contracts (0 to 18m)',(data.expiring_contracts||0).toLocaleString(),fmtMoney(data.expiring_usd)+' incumbent renewals coming due',false],
       thirdCard,
       fourthCard
@@ -143,8 +161,8 @@
       kpiGrid.appendChild(box);
     });
 
-    var scopeLbl=(st==='ALL')?'Nationwide':st;
-    sampleTitle.textContent='Sample Recently Funded Buyers: '+vObj.label+' ('+scopeLbl+')';
+    var stLabel=(st==='ALL')?'Nationwide':(ST_NAMES[st]||st);
+    sampleTitle.textContent='Sample Recently Funded Buyers: '+vObj.label+' ('+stLabel+')';
     sampleBody.textContent='';
     var teasers=data.teasers||[];
     if(!teasers.length){
@@ -166,13 +184,41 @@
       });
     }
 
+    if(topStatesPanel){
+      topStatesPanel.textContent='';
+      if(st==='ALL'){
+        topStatesPanel.hidden=false;
+        topStatesPanel.appendChild(el('h2','','Top 10 States by Funded Buyers ('+vObj.label+')'));
+        topStatesPanel.appendChild(el('div','meta','Select any state below to drill into local buyers, expiring contracts, and open checkbook records.'));
+        var grid=el('div','top-states-grid');
+        var ranked=Object.keys(vObj.by_state||{}).map(function(code){
+          var sObj=vObj.by_state[code]||{};
+          return {code:code,cnt:Number(sObj.fresh_buyers||0),usd:Number(sObj.fresh_usd||0)};
+        }).filter(function(x){return x.cnt>0;}).sort(function(a,b){return (b.cnt-a.cnt)||(b.usd-a.usd);}).slice(0,10);
+        ranked.forEach(function(item){
+          var b=el('button','top-state-btn');
+          b.type='button';
+          b.appendChild(document.createTextNode(ST_NAMES[item.code]||item.code));
+          b.appendChild(el('span','',item.cnt.toLocaleString()+' buyers'));
+          b.addEventListener('click',function(){stSel.value=item.code;render();window.scrollTo({top:0,behavior:'smooth'});});
+          grid.appendChild(b);
+        });
+        topStatesPanel.appendChild(grid);
+      }else{
+        topStatesPanel.hidden=true;
+      }
+    }
+
     cbPanel.textContent='';
-    cbPanel.appendChild(el('h2','','Open Checkbook and Cooperative Spending Footprint ('+scopeLbl+')'));
+    cbPanel.appendChild(el('h2','','Open Checkbook and Cooperative Spending Footprint ('+stLabel+')'));
     if(st!=='ALL'&&doc.checkbooks_by_state[st]){
       var cb=doc.checkbooks_by_state[st];
-      cbPanel.appendChild(el('div','meta','Verified '+st+' open checkbook records: '+cb.pos.toLocaleString()+' vendor payment records totaling '+fmtMoney(cb.usd)+' ('+cb.coop_pos.toLocaleString()+' tagged cooperative or master contract records totaling '+fmtMoney(cb.coop_usd)+').'));
+      var cbTxt=(cb.coop_pos===cb.pos)
+        ?('Verified '+stLabel+' open checkbook records: '+cb.pos.toLocaleString()+' cooperative and master-contract vendor payments totaling '+fmtMoney(cb.usd)+'.')
+        :('Verified '+stLabel+' open checkbook records: '+cb.pos.toLocaleString()+' vendor payments totaling '+fmtMoney(cb.usd)+' ('+cb.coop_pos.toLocaleString()+' tagged cooperative or master contract records totaling '+fmtMoney(cb.coop_usd)+').');
+      cbPanel.appendChild(el('div','meta',cbTxt));
     }else if(st!=='ALL'){
-      cbPanel.appendChild(el('div','meta','Open checkbook telemetry is currently aggregated across '+Object.keys(doc.checkbooks_by_state).length+' states; '+st+' buyers are tracked through federal grants, E-Rate Category 2 budgets, and active open solicitations.'));
+      cbPanel.appendChild(el('div','meta','Open checkbook telemetry is currently aggregated across '+Object.keys(doc.checkbooks_by_state).length+' states; '+stLabel+' buyers are tracked through federal grants, E-Rate Category 2 budgets, and active open solicitations.'));
     }else{
       var totPos=0,totUsd=0,totCoop=0;
       Object.keys(doc.checkbooks_by_state).forEach(function(k){
@@ -182,14 +228,26 @@
       });
       cbPanel.appendChild(el('div','meta','Active open checkbook coverage across '+Object.keys(doc.checkbooks_by_state).length+' states: '+totPos.toLocaleString()+' verified public vendor payment records totaling '+fmtMoney(totUsd)+' ('+totCoop.toLocaleString()+' tagged cooperative or master contract records).'));
     }
+    if(st!=='ALL'&&ST_NAMES[st]){
+      var linkRow=el('div','link-row');
+      var guideA=el('a','text-link','Open full '+ST_NAMES[st]+' SLED & procurement guide');
+      guideA.href='/sled/'+stSlug(st)+'/';
+      linkRow.appendChild(guideA);
+      cbPanel.appendChild(linkRow);
+    }
 
-    ctaTitle.textContent='Get 50 named '+scopeLbl+' buyers for your sales team.';
-    var subj=encodeURIComponent('50-Account Funded Buyer Sample: '+vObj.label+' ('+scopeLbl+')');
-    var body=encodeURIComponent('Hi Justin,\n\nMy company sells into '+vObj.label+' and wants to review a 50-account sample of recently funded '+scopeLbl+' public buyers on an agreed-upon percentage of closed revenue.\n');
+    ctaTitle.textContent=(st==='ALL')
+      ?'Get 50 named public buyers nationwide for your sales team.'
+      :('Get 50 named '+stLabel+' public buyers for your sales team.');
+    var subj=encodeURIComponent('50-Account Funded Buyer Sample: '+vObj.label+' ('+stLabel+')');
+    var body=encodeURIComponent('Hi Justin,\n\nMy company sells into '+vObj.label+' and wants to review a 50-account sample of recently funded '+(st==='ALL'?'nationwide':stLabel)+' public buyers on an agreed-upon percentage of closed revenue.\n');
     ctaBtn.href='mailto:justin@brilliantsalespartners.com?subject='+subj+'&body='+body;
   }
 
-  var initSt=(new URLSearchParams(window.location.search).get('state')||'').trim().toUpperCase();
+  var sp=new URLSearchParams(window.location.search);
+  var initSt=(sp.get('state')||'').trim().toUpperCase();
+  var initVert=(sp.get('vertical')||'').trim().toLowerCase();
+  if(initVert==='public_safety_ems')initVert='public_safety_fire';
   fetch('./coop-calc-data.json').then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(d){
     doc=d;
     Object.keys(d.verticals).forEach(function(k){
@@ -198,15 +256,34 @@
       vertSel.appendChild(o);
     });
     (d.meta.states_covered||[]).forEach(function(st){
-      var o=el('option','',st);
+      var o=el('option','',st+' - '+(ST_NAMES[st]||st));
       o.value=st;
       stSel.appendChild(o);
     });
+    if(/^[a-z0-9_]+$/.test(initVert)&&d.verticals[initVert]){vertSel.value=initVert;}
     if(/^[A-Z]{2}$/.test(initSt)&&stSel.querySelector('option[value="'+initSt+'"]')){stSel.value=initSt;}
     render();
   }).catch(function(){
     cbPanel.textContent='Unable to load funded buyer data right now. Email me directly for a state buyer sample.';
   });
+
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var u=window.location.origin+window.location.pathname+'?vertical='+encodeURIComponent(vertSel.value)+(stSel.value!=='ALL'?('&state='+encodeURIComponent(stSel.value)):'');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(u).then(function(){
+          copyBtn.textContent='Link copied';
+          setTimeout(function(){copyBtn.textContent='Copy Filter Link';},2500);
+        }).catch(function(){
+          copyBtn.textContent='Copy unavailable';
+          setTimeout(function(){copyBtn.textContent='Copy Filter Link';},2500);
+        });
+      }else{
+        copyBtn.textContent='Copy unavailable';
+        setTimeout(function(){copyBtn.textContent='Copy Filter Link';},2500);
+      }
+    });
+  }
 
   vertSel.addEventListener('change',render);
   stSel.addEventListener('change',render);
