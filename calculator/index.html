@@ -334,6 +334,10 @@
     ctaBtn.href=mailHref;
     var altMail=document.querySelector('#request-form .lf-alt');
     if(altMail)altMail.href=mailHref;
+    var ppIn=document.querySelector('#request-form input[name="page_path"]');
+    if(ppIn)ppIn.value='/calculator/?vertical='+encodeURIComponent(vertSel.value)+(st!=='ALL'?('&state='+encodeURIComponent(st)):'');
+    var ruIn=document.querySelector('#request-form input[name="return_url"]');
+    if(ruIn)ruIn.value=buildShareUrl();
     var notesEl=document.getElementById('bsp-calc-notes');
     if(notesEl&&!notesEl.value){notesEl.placeholder='Interested in '+vObj.label+' ('+stLabel+'): list your co-op contract and priority states';}
   }
