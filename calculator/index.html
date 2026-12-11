@@ -9,11 +9,15 @@
 <meta name="description" content="Filter live non-healthcare public grants, expiring contracts, municipal bonds, E-Rate budgets, and 21-state checkbooks by vertical and state.">
 <meta name="author" content="Justin Brilliant">
 <link rel="canonical" href="https://brilliantsalespartners.com/calculator/">
+<meta property="og:site_name" content="Brilliant Sales Partners">
 <meta property="og:title" content="Funded Public Buyer Lookup | Brilliant Sales Partners">
 <meta property="og:description" content="Filter live non-healthcare public grants, expiring contracts, municipal bonds, E-Rate budgets, and 21-state checkbooks by vertical and state.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://brilliantsalespartners.com/calculator/">
 <meta property="og:image" content="https://brilliantsalespartners.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brilliant Sales Partners">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/literata-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -24,7 +28,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XG6723BXT5"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XG6723BXT5');</script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Brilliant Sales Partners Funded Public Buyer Lookup", "url": "https://brilliantsalespartners.com/calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "All", "description": "Filter live non-healthcare public grants, expiring contracts, municipal bonds, E-Rate budgets, and 21-state checkbooks by vertical and state."}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Brilliant Sales Partners", "item": "https://brilliantsalespartners.com/"}, {"@type": "ListItem", "position": 2, "name": "Funded Buyer Lookup", "item": "https://brilliantsalespartners.com/calculator/"}]}]</script>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site-7b71452e17.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to main content</a>
@@ -73,19 +77,68 @@
       </div>
     </div>
 
-    <div class="panel" id="topStatesPanel"></div>
+    <div class="panel" id="topStatesPanel" hidden></div>
     <div class="panel" id="checkbookPanel"><noscript><p class="meta">Enable JavaScript to inspect live state-by-state buyer counts, or browse the <a href="/sled/">50-State SLED Guides</a>.</p></noscript></div>
-
-    <div class="cta-box">
-      <div>
+  </div>
+</section>
+<section class="cta-band">
+  <div class="shell">
+    <div class="cta-grid">
+      <div class="cta-copy">
+        <p class="scope-label">Zero Upfront Retainer</p>
         <h2 id="ctaTitle">Request 50 named funded buyers for your sales team.</h2>
         <p>Zero upfront retainer and zero per-lead fee. I only earn an agreed-upon percentage when a registered public account closes on your contract.</p>
+        <address>
+          <a id="ctaBtn" href="mailto:justin@brilliantsalespartners.com">justin@brilliantsalespartners.com</a>
+          <a href="tel:+18479891727">(847) 989-1727</a>
+        </address>
       </div>
-      <a id="ctaBtn" class="btn btn-wheat" href="mailto:justin@brilliantsalespartners.com">Request 50-Account Sample</a>
+      
+    <div class="lead-card" id="request-form">
+      <p class="lf-title" id="bsp-calc-h">Request a 50-account funded buyer sample</p>
+      <p class="lf-sub">Pre-filtered to your selected vertical and state. Zero upfront cost.</p>
+      <form action="https://rhd-lead-inbox.jbrilliant97.workers.dev/api/lead" method="POST" data-lead-form novalidate aria-labelledby="bsp-calc-h">
+        <input type="hidden" name="site" value="bsp">
+        <input type="hidden" name="form_type" value="bsp_calculator">
+        <input type="hidden" name="page_path" value="/calculator/">
+        <input type="hidden" name="return_url" value="https://brilliantsalespartners.com/calculator/">
+        <input type="text" name="_hp" class="hp-field" tabindex="-1" aria-hidden="true" autocomplete="off">
+        <div class="lf-grid">
+          <div class="lf-field">
+            <label for="bsp-calc-org">Company name <span aria-hidden="true">*</span></label>
+            <input id="bsp-calc-org" name="organization" type="text" autocomplete="organization" maxlength="160" required aria-invalid="false" data-error="bsp-calc-org-err">
+            <span id="bsp-calc-org-err" class="lf-err">Please enter your organization name.</span>
+          </div>
+          <div class="lf-field">
+            <label for="bsp-calc-email">Work email <span aria-hidden="true">*</span></label>
+            <input id="bsp-calc-email" name="email" type="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="160" required aria-invalid="false" data-error="bsp-calc-email-err">
+            <span id="bsp-calc-email-err" class="lf-err">Please enter a valid work email address.</span>
+          </div>
+          <div class="lf-field">
+            <label for="bsp-calc-name">Your name (optional)</label>
+            <input id="bsp-calc-name" name="contact_name" type="text" autocomplete="name" maxlength="120" aria-invalid="false">
+          </div>
+          <div class="lf-field">
+            <label for="bsp-calc-phone">Phone (optional)</label>
+            <input id="bsp-calc-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" aria-invalid="false">
+          </div>
+          <div class="lf-field lf-full">
+            <label for="bsp-calc-notes">Co-op vehicle and target territories (optional)</label>
+            <textarea id="bsp-calc-notes" name="notes" rows="2" maxlength="600" placeholder="e.g., Sourcewell / TIPS / OMNIA contract holder targeting TX, OH, PA" aria-invalid="false"></textarea>
+          </div>
+        </div>
+        <div class="lf-actions">
+          <button type="submit" class="btn btn-wheat lf-btn">Request 50-Account Sample</button>
+          <a class="lf-alt" href="mailto:justin@brilliantsalespartners.com?subject=50-Account%20Funded%20Buyer%20Sample">Prefer email? Open your email app</a>
+        </div>
+        <output class="lf-status" role="status" aria-live="polite"></output>
+      </form>
+    </div>
     </div>
   </div>
 </section>
 
+<div class="shell print-foot">Brilliant Sales Partners | brilliantsalespartners.com | justin@brilliantsalespartners.com | (847) 989-1727 | Public datasets only; zero public-agency fees.</div>
 </main>
 <footer class="site-footer">
   <div class="shell">
@@ -103,7 +156,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site-9d0e06a67a.js" defer></script>
 <script>
 (function(){
   var doc=null;
@@ -122,8 +175,9 @@
   var ST_NAMES={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
   function stSlug(code){return String(ST_NAMES[code]||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
   function csvCell(v){
+    if(typeof v==='number'&&isFinite(v))return String(v);
     var s=(v===null||v===undefined)?'':String(v);
-    if(/^[=+\-@\t\r]/.test(s))s="'"+s;
+    if(/^[\s]*[=+\-@\t\r]/.test(s))s="'"+s;
     return '"'+s.replace(/"/g,'""')+'"';
   }
   function buildShareUrl(){
@@ -155,20 +209,34 @@
     var data=(st==='ALL')?vObj.national:(vObj.by_state[st]||{fresh_buyers:0,fresh_usd:0,open_rfps:0,expiring_contracts:0,expiring_usd:0,muni_bonds:0,muni_bonds_usd:0,board_signals:0,c2_districts:0,c2_usd:0,teasers:[]});
 
     kpiGrid.textContent='';
+    var cbRow=(st!=='ALL'&&doc.checkbooks_by_state[st])?doc.checkbooks_by_state[st]:null;
+    var totCbPos=0,totCbUsd=0;
+    Object.keys(doc.checkbooks_by_state||{}).forEach(function(k){totCbPos+=(doc.checkbooks_by_state[k].pos||0);totCbUsd+=(doc.checkbooks_by_state[k].usd||0);});
+    var secondCard=(data.expiring_contracts||0)>0
+      ?['Expiring Contracts (18m)',(data.expiring_contracts||0).toLocaleString(),fmtMoney(data.expiring_usd)+' incumbent renewals coming due',false]
+      :((data.open_rfps||0)>0
+        ?['Live Open RFPs & Bids',(data.open_rfps||0).toLocaleString(),'Public solicitations currently open for bids',false]
+        :(cbRow
+          ?['State Checkbook Rows',(cbRow.pos||0).toLocaleString(),fmtMoney(cbRow.usd)+' verified public payments in '+st,false]
+          :['Open Checkbook Rows',totCbPos.toLocaleString(),fmtMoney(totCbUsd)+' across '+Object.keys(doc.checkbooks_by_state||{}).length+' states',false]));
     var thirdCard=(data.muni_bonds||0)>0
       ?['Active Muni Bonds (36m)',(data.muni_bonds||0).toLocaleString(),fmtMoney(data.muni_bonds_usd)+' active bond proceeds',false]
-      :['Live Open RFPs & Bids',(data.open_rfps||0).toLocaleString(),'Public solicitations currently open for bids',false];
+      :((data.open_rfps||0)>0&&secondCard[0]!=='Live Open RFPs & Bids'
+        ?['Live Open RFPs & Bids',(data.open_rfps||0).toLocaleString(),'Public solicitations currently open for bids',false]
+        :['Indexed Co-op Holders',(vObj.tracked_coop_holders||0).toLocaleString(),'Active contract holders tracked in this vertical',false]);
     var fourthCard=vObj.use_c2
-      ?['E-Rate C2 Entities (>=$50K)',(data.c2_districts||0).toLocaleString(),fmtMoney(data.c2_usd)+' unspent Category 2 school and library headroom',false]
+      ?['E-Rate C2 Entities',(data.c2_districts||0).toLocaleString(),fmtMoney(data.c2_usd)+' unspent Category 2 headroom (>=$50K)',false]
       :((data.board_signals||0)>0
         ?['Pre-RFP Board Signals',(data.board_signals||0).toLocaleString(),'Council and board capital approvals',false]
-        :['Indexed Co-op Holders',(vObj.tracked_coop_holders||0).toLocaleString(),'Active contract holders tracked in this vertical',false]);
+        :(thirdCard[0]!=='Indexed Co-op Holders'
+          ?['Indexed Co-op Holders',(vObj.tracked_coop_holders||0).toLocaleString(),'Active contract holders tracked in this vertical',false]
+          :['Open Checkbook States',Object.keys(doc.checkbooks_by_state||{}).length.toString(),'States with verified open vendor payment logs',false]));
     var card1Sub=(data.muni_bonds||0)>0
       ?(fmtMoney(data.fresh_usd)+' since Aug 2026 + '+(data.open_rfps||0).toLocaleString()+' open RFPs')
       :(fmtMoney(data.fresh_usd)+' in verified awards since Aug 2026');
     var cards=[
       ['Fresh Funded Buyers',(data.fresh_buyers||0).toLocaleString(),card1Sub,true],
-      ['Expiring Contracts (0 to 18m)',(data.expiring_contracts||0).toLocaleString(),fmtMoney(data.expiring_usd)+' incumbent renewals coming due',false],
+      secondCard,
       thirdCard,
       fourthCard
     ];
@@ -262,7 +330,12 @@
       :('Get 50 named '+stLabel+' public buyers for your sales team.');
     var subj=encodeURIComponent('50-Account Funded Buyer Sample: '+vObj.label+' ('+stLabel+')');
     var body=encodeURIComponent('Hi Justin,\n\nMy company sells into '+vObj.label+' and wants to review a 50-account sample of recently funded '+(st==='ALL'?'nationwide':stLabel)+' public buyers on an agreed-upon percentage of closed revenue.\n');
-    ctaBtn.href='mailto:justin@brilliantsalespartners.com?subject='+subj+'&body='+body;
+    var mailHref='mailto:justin@brilliantsalespartners.com?subject='+subj+'&body='+body;
+    ctaBtn.href=mailHref;
+    var altMail=document.querySelector('#request-form .lf-alt');
+    if(altMail)altMail.href=mailHref;
+    var notesEl=document.getElementById('bsp-calc-notes');
+    if(notesEl&&!notesEl.value){notesEl.placeholder='Interested in '+vObj.label+' ('+stLabel+'): list your co-op contract and priority states';}
   }
 
   var sp=new URLSearchParams(window.location.search);
@@ -316,7 +389,7 @@
       var url=URL.createObjectURL(blob);
       var a=document.createElement('a');
       a.href=url;
-      a.download='brilliantsalespartners-'+(stSel.value==='ALL'?'nationwide':stSel.value.toLowerCase())+'-buyers.csv';
+      a.download='brilliantsalespartners-'+vertSel.value.replace(/[^a-z0-9]+/gi,'-')+'-'+(stSel.value==='ALL'?'nationwide':stSel.value.toLowerCase())+'-buyers.csv';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
