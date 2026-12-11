@@ -19,6 +19,7 @@
 <link rel="preload" href="/assets/fonts/literata-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/assets/manifest.webmanifest">
 <meta name="google-site-verification" content="HuDNMVoWq_Hei80RcLVaYDYrZdTKT0D3wyA07uUhDjM">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XG6723BXT5"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XG6723BXT5');</script>
@@ -57,8 +58,13 @@
     <div class="kpis" id="kpiGrid"></div>
 
     <div class="panel">
-      <h2 id="sampleTitle">Sample Recently Funded Public Buyers</h2>
-      <div id="sampleSub" class="meta">Public schools, cities, counties, utilities, and agencies awarded verified funds on or after August 1, 2026 (zero personal contact data shown).</div>
+      <div class="panel-head">
+        <div>
+          <h2 id="sampleTitle">Sample Recently Funded Public Buyers</h2>
+          <div id="sampleSub" class="meta">Public schools, cities, counties, utilities, and agencies awarded verified funds on or after August 1, 2026 (zero personal contact data shown).</div>
+        </div>
+        <button id="exportCalcCsv" type="button" class="btn btn-line btn-sm no-print">Download Sample CSV</button>
+      </div>
       <div tabindex="0" role="region" aria-labelledby="sampleTitle" class="tbl-wrap">
         <table>
           <thead><tr><th scope="col">Public Buyer Agency</th><th scope="col">Location</th><th scope="col">Award</th><th scope="col">Award Date</th><th scope="col">Spend By</th><th scope="col">Funding Program</th></tr></thead>
@@ -93,8 +99,6 @@
         <a href="mailto:justin@brilliantsalespartners.com?subject=Brilliant%20Sales%20Partners%20Inquiry">justin@brilliantsalespartners.com</a>
         <span aria-hidden="true">|</span>
         <a href="tel:+18479891727">(847) 989-1727</a>
-        <span aria-hidden="true">|</span>
-        <span>Glenview, IL</span>
       </div>
     </div>
   </div>
@@ -103,6 +107,7 @@
 <script>
 (function(){
   var doc=null;
+  var lastTeasers=[];
   var vertSel=document.getElementById('vertSel');
   var stSel=document.getElementById('stSel');
   var kpiGrid=document.getElementById('kpiGrid');
@@ -111,10 +116,24 @@
   var topStatesPanel=document.getElementById('topStatesPanel');
   var cbPanel=document.getElementById('checkbookPanel');
   var copyBtn=document.getElementById('copyFilterBtn');
+  var csvBtn=document.getElementById('exportCalcCsv');
   var ctaTitle=document.getElementById('ctaTitle');
   var ctaBtn=document.getElementById('ctaBtn');
   var ST_NAMES={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
   function stSlug(code){return String(ST_NAMES[code]||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
+  function csvCell(v){
+    var s=(v===null||v===undefined)?'':String(v);
+    if(/^[=+\-@\t\r]/.test(s))s="'"+s;
+    return '"'+s.replace(/"/g,'""')+'"';
+  }
+  function buildShareUrl(){
+    return window.location.origin+window.location.pathname+'?vertical='+encodeURIComponent(vertSel.value)+(stSel.value!=='ALL'?('&state='+encodeURIComponent(stSel.value)):'');
+  }
+  function syncUrl(){
+    if(!window.history||!window.history.replaceState)return;
+    var u=buildShareUrl();
+    if(u!==window.location.href){try{window.history.replaceState(null,'',u);}catch(e){}}
+  }
 
   function el(tag,cls,txt){
     var n=document.createElement(tag);
@@ -137,7 +156,7 @@
 
     kpiGrid.textContent='';
     var thirdCard=(data.muni_bonds||0)>0
-      ?['Active Municipal Bonds (36m Clock)',(data.muni_bonds||0).toLocaleString(),fmtMoney(data.muni_bonds_usd)+' active bond proceeds',false]
+      ?['Active Muni Bonds (36m)',(data.muni_bonds||0).toLocaleString(),fmtMoney(data.muni_bonds_usd)+' active bond proceeds',false]
       :['Live Open RFPs & Bids',(data.open_rfps||0).toLocaleString(),'Public solicitations currently open for bids',false];
     var fourthCard=vObj.use_c2
       ?['E-Rate C2 Entities (>=$50K)',(data.c2_districts||0).toLocaleString(),fmtMoney(data.c2_usd)+' unspent Category 2 school and library headroom',false]
@@ -165,6 +184,8 @@
     sampleTitle.textContent='Sample Recently Funded Buyers: '+vObj.label+' ('+stLabel+')';
     sampleBody.textContent='';
     var teasers=data.teasers||[];
+    lastTeasers=teasers;
+    if(csvBtn)csvBtn.disabled=!teasers.length;
     if(!teasers.length){
       var tr=el('tr');
       var td=el('td','meta','No single-state award sample cached for this exact vertical and state filter; switch to All 50 States or request a custom 50-account sample below.');
@@ -200,7 +221,7 @@
           b.type='button';
           b.appendChild(document.createTextNode(ST_NAMES[item.code]||item.code));
           b.appendChild(el('span','',item.cnt.toLocaleString()+' buyers'));
-          b.addEventListener('click',function(){stSel.value=item.code;render();window.scrollTo({top:0,behavior:'smooth'});});
+          b.addEventListener('click',function(){stSel.value=item.code;render();syncUrl();window.scrollTo({top:0,behavior:'smooth'});});
           grid.appendChild(b);
         });
         topStatesPanel.appendChild(grid);
@@ -269,7 +290,7 @@
 
   if(copyBtn){
     copyBtn.addEventListener('click',function(){
-      var u=window.location.origin+window.location.pathname+'?vertical='+encodeURIComponent(vertSel.value)+(stSel.value!=='ALL'?('&state='+encodeURIComponent(stSel.value)):'');
+      var u=buildShareUrl();
       if(navigator.clipboard&&navigator.clipboard.writeText){
         navigator.clipboard.writeText(u).then(function(){
           copyBtn.textContent='Link copied';
@@ -284,9 +305,28 @@
       }
     });
   }
+  if(csvBtn){
+    csvBtn.addEventListener('click',function(){
+      if(!lastTeasers.length)return;
+      var lines=[['Public Buyer Agency','Location','Award USD','Award Date','Spend By','Funding Program','Source'].map(csvCell).join(',')];
+      lastTeasers.forEach(function(t){
+        lines.push([t.org,t.loc,Math.round(Number(t.amt||0)),t.date||'',t.spend_by||'Verify notice',t.program||'','brilliantsalespartners.com'].map(csvCell).join(','));
+      });
+      var blob=new Blob([lines.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'});
+      var url=URL.createObjectURL(blob);
+      var a=document.createElement('a');
+      a.href=url;
+      a.download='brilliantsalespartners-'+(stSel.value==='ALL'?'nationwide':stSel.value.toLowerCase())+'-buyers.csv';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function(){URL.revokeObjectURL(url);},1000);
+      if(typeof window.gtag==='function'){window.gtag('event','csv_export',{event_category:'engagement',page_path:location.pathname,rows:lastTeasers.length});}
+    });
+  }
 
-  vertSel.addEventListener('change',render);
-  stSel.addEventListener('change',render);
+  vertSel.addEventListener('change',function(){render();syncUrl();});
+  stSel.addEventListener('change',function(){render();syncUrl();});
 })();
 </script>
 </body>

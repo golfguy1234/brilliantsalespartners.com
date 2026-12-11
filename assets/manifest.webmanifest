@@ -1,0 +1,15 @@
+{
+  "name": "Brilliant Sales Partners",
+  "short_name": "BSP",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0F2742",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
